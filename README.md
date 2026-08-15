@@ -7,7 +7,7 @@ Hello! I'm **Ayman Atta **, I am a communications and computer engineer and a da
 ## 🌟 About Me
 
 - **Name**: Ayman Atta  
-- **Profession**: Artificial intelligence Engineering | ML @Trainer At NTI | ML | DL
+- **Profession**: Artificial intelligence Engineering | AL & ML   | DL
 - **Interests**: Artificial intelligence, Programming,  and Continuous Learning  
 - **Mission**: To leverage my skills and knowledge to solve real-world problems while growing as a professional.  
 
